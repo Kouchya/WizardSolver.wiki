@@ -1,1 +1,3 @@
-Welcome to the WizardSolver wiki!
+Welcome to the WizardSolver wiki!      
+       
+Tutorial: 

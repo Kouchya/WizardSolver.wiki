@@ -1,3 +1,3 @@
 Welcome to the WizardSolver wiki!      
        
-Tutorial: 
+[Tutorial](https://github.com/Kouchya/WizardSolver/wiki/Tutorial)   

@@ -11,9 +11,12 @@ Let's see an example.
 Input: `PossibleWords["#p@#4*s#@#!e#","&4+2=&5;GP[3,7,8];~6~7~8"]`    
 Output: `{"capacity"}`    
 
-Index        
+**Index**          
 [Regular Expression](https://github.com/Kouchya/WizardSolver/wiki/Tutorial#regular-expression)         
-[Statistic Test](https://github.com/Kouchya/WizardSolver/wiki/Tutorial#statistic-test)
+[Word Test](https://github.com/Kouchya/WizardSolver/wiki/Tutorial#word-test)     
+[Statistic Test](https://github.com/Kouchya/WizardSolver/wiki/Tutorial#statistic-test)     
+[Function Test](https://github.com/Kouchya/WizardSolver/wiki/Tutorial#function-test)     
+[Equation Test](https://github.com/Kouchya/WizardSolver/wiki/Tutorial#equation-test)     
 
 ## Regular Expression
 We use **identifier(@, #, \*)** to represent a letter.      

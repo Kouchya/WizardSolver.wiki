@@ -11,6 +11,10 @@ Let's see an example.
 Input: `PossibleWords["#p@#4*s#@#!e#","&4+2=&5;GP[3,7,8];~6~7~8"]`    
 Output: `{"capacity"}`    
 
+Index        
+[Regular Expression](https://github.com/Kouchya/WizardSolver/wiki/Tutorial#regular-expression)         
+[Statistic Test](https://github.com/Kouchya/WizardSolver/wiki/Tutorial#statistic-test)
+
 ## Regular Expression
 We use **identifier(@, #, \*)** to represent a letter.      
 @ means a vowel, # means a consonant, and * means an unknown letter.      
@@ -36,5 +40,10 @@ Example:
 Input: `PossibleWords["@p*c#*f#!ae@#s",""]`      
 Output: `{"excited"}`
     
-## Word test     
-WizardSolver uses **wave(~)** to connect letters to form new words, prefixes and postfixes.
+## Word Test     
+WizardSolver uses **wave(~)** to connect letters to form new words, prefixes and postfixes.       
+
+
+## Statistic Test     
+## Function Test     
+## Equation Test     
